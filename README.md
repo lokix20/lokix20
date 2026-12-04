@@ -6,8 +6,7 @@ AI and full-stack engineer building production LLM applications. Seeking interns
 <p align="center">
   <a href="https://github.com/lokix20"><b>github.com/lokix20</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mundru-loknath-a497a7321">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:loknathmundru@gmail.com">loknathmundru@gmail.com</a> &nbsp;·&nbsp;
-  Vinukonda, Andhra Pradesh
+  <a href="mailto:loknathmundru@gmail.com">loknathmundru@gmail.com</a>
 </p>
 
 ---
