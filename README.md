@@ -40,7 +40,7 @@ Life-insurance needs analysis cross-checking Net Needs with Human Life Value, ex
 
 **Haritha Sahayak — AI farmer advisory system**
 Crop-disease detection and farmer query support. MobileNetV3 model: 98.4% accuracy, 54,305 images across 38 classes.
-[Repository](https://github.com/lokix20/GEN-AI)
+[Repository](https://github.com/lokix20/haritha-sahayak)
 
 **Customer churn prediction and CLV**
 Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Lifelines and SHAP.
