@@ -4,7 +4,7 @@ Aspiring AI and backend developer focused on building real-world products that s
 
 Seeking entry-level AI, backend and data science roles.
 
-[LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com) · [Wellfound](https://wellfound.com/u/mundru-loknath)
+[Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com) · [Wellfound](https://wellfound.com/u/mundru-loknath)
 
 ## Tech Stack
 
