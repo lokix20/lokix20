@@ -27,8 +27,16 @@ Python full-stack training and project work with AI/ML.
 
 ## Selected projects
 
+**BillFlow — voice-first billing for small shops**
+Speak a sale, get a correct bill and ledger entry. I worked on backend and systems: a 6-language parser, guardrailed local LLM fallback, integer-paise append-only ledger and Supabase row-level security. Finalist at the Wispr Flow × Scaler "India Runs on Voice" finale.
+[Repository](https://github.com/bharath-builds/BIllFlow)
+
 **Mailoma — AI email intelligence platform**
 Classifies, summarises and prioritises Gmail and Outlook mail with LLMs across 14 domains. 92.3% accuracy on 104 audited emails. Next.js, TypeScript, Python, Supabase, PostgreSQL, Gemini Flash Lite.
+
+**Intelligent Life Insurance Needs Finder & Digital Advisory Platform**
+Life-insurance needs analysis cross-checking Net Needs with Human Life Value, exact premium pricing and an ML policy ranker. Next.js, TypeScript, FastAPI, Python, Supabase.
+[Repository](https://github.com/yaswanthjyothula/Insurance)
 
 **Haritha Sahayak — AI farmer advisory system**
 Crop-disease detection and farmer query support. MobileNetV3 model: 98.4% accuracy, 54,305 images across 38 classes.
