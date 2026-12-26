@@ -1,10 +1,18 @@
 # Loknath Mundru
 
-Aspiring AI and backend developer. I am looking for AI, backend and full-stack internships. I build backend systems, LLM applications and machine learning models with Python, TypeScript, PostgreSQL and Supabase.
-
-B.Tech CSE in Data Science student at Centurion University, 2024 to 2028, CGPA 8.0. IBM Certified Data Analyst.
+Aspiring AI and backend developer. B.Tech CSE in Data Science, Centurion University, 2028.
 
 [Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
+
+## About
+
+I build backend systems, LLM applications and machine learning models with Python, TypeScript, PostgreSQL and Supabase. My recent work covers data cleaning pipelines, email classification and voice based billing. I like systems that are tested, measured and easy to explain.
+
+IBM Certified Data Analyst. CGPA 8.0.
+
+## Open to
+
+AI, backend and full-stack internships. Remote or Hyderabad. Available to start immediately.
 
 ## Tech Stack
 
@@ -25,17 +33,17 @@ Built a data cleaning and validation system with 4 modules. Team of 3. Stack: Py
 **Python Full Stack Intern, Infosys Springboard** (Dec 2026 to Feb 2027)
 Training in Python full-stack development and AI/ML through the Infosys Springboard programme.
 
-## Selected projects
+## Selected Projects
 
 **BillFlow: voice-first billing for small shops**
-Speak a sale, get a correct bill and ledger entry. I worked on backend and systems: a 6-language parser, a local LLM fallback with checks, an integer-paise append-only ledger and Supabase row-level security. Top 500 finalist at the Scaler x Wispr Flow "India Runs on Voice" finale, among 1 lakh participants.
+Role: backend and systems. Stack: React, TypeScript, Supabase, Ollama. Speak a sale, get a correct bill and ledger entry. 6-language parser at about 11 ms. Local LLM fallback with checks. Integer-paise append-only ledger. Supabase row-level security. 42+ test suites. 0 wrong-money errors in tests.
 [Repository](https://github.com/lokix20/BIllFlow)
 
 **Mailoma: AI email intelligence platform**
-It classifies, summarises and prioritises Gmail and Outlook emails using LLMs. Covers 14 domains. Modules: Smart Inbox, Action Centre and Deadlines. 96 of 104 audited emails classified correctly, 92.3% accuracy. My role is backend. Team of 4. Work is ongoing. Repo is private. Stack: Next.js, TypeScript, Supabase, PostgreSQL, Gemini.
+Role: backend. Team of 4. Stack: Next.js, TypeScript, Supabase, PostgreSQL, Gemini. Classifies, summarises and prioritises Gmail and Outlook emails using LLMs across 14 domains. Modules: Smart Inbox, Action Centre and Deadlines. 96 of 104 audited emails classified correctly, 92.3% accuracy. Work is ongoing. Repo is private.
 
 **Life Insurance Needs Finder and Advisory Platform**
-Life cover calculation using Net Needs checked against Human Life Value, exact premium pricing from rate tables and an ML policy ranker. 656 tests, 10 to 35 ms API responses. Stack: Next.js, TypeScript, FastAPI, Supabase.
+Stack: Next.js, TypeScript, FastAPI, Supabase. Life cover calculation using Net Needs checked against Human Life Value. Exact premium pricing from rate tables. ML policy ranker with 41% top-1 result on held-out data. 656 tests. API responses in 10 to 35 ms.
 [Repository](https://github.com/lokix20/Insurance)
 
 **Haritha Sahayak: AI farmer advisory system**
@@ -46,7 +54,7 @@ Crop disease detection and farmer query support. MobileNetV3 model: 98.4% accura
 Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Lifelines and SHAP.
 [Repository](https://github.com/lokix20/Customer-churn)
 
-## Certifications and awards
+## Certifications
 
 - IBM AI Engineering Professional Certificate, IBM, 2026
 - IBM Deep Learning with PyTorch, Keras and TensorFlow, IBM, 2026
@@ -54,6 +62,21 @@ Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Life
 - Microsoft Power BI Data Analyst Professional Certificate, 2026
 - IBM Data Analyst Professional Certificate, IBM, 2026
 - Model Context Protocol: Advanced Topics, Anthropic, 2026
+
+## Awards
+
 - Top 500 Finalist, Scaler x Wispr Flow Hackathon, among 1 lakh participants
 - Special Jury Award, Talent AP Hackathon, top 15 of 700 applications
 - 1st Place, AI-Powered Hackathon (college) and Quantum Hackathon (Fall Fest)
+
+## Education
+
+Centurion University, Andhra Pradesh. B.Tech, CSE in Data Science, 2024 to 2028. CGPA 8.0.
+Sri Chaitanya Junior College. Intermediate, TS Board, 93.7%, 2022 to 2024.
+Sri Chaitanya High School. Secondary School, TS Board, 87%, 2022.
+
+## Contact
+
+Email: loknathmundru@gmail.com
+LinkedIn: https://www.linkedin.com/in/mundru-loknath-a497a7321
+Portfolio: https://portfolio-seven-lovat-50.vercel.app
