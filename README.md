@@ -4,7 +4,7 @@ Aspiring AI and backend developer. I am looking for AI, backend and full-stack i
 
 B.Tech CSE in Data Science student at Centurion University, 2024 to 2028, CGPA 8.0. IBM Certified Data Analyst.
 
-[Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com) · [Wellfound](https://wellfound.com/u/mundru-loknath)
+[Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
 
 ## Tech Stack
 
