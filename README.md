@@ -1,20 +1,20 @@
-![Loknath Mundru, Aspiring AI and backend developer](assets/banner.svg)
+# Loknath Mundru
 
-B.Tech CSE in Data Science, Centurion University, 2028.
+Aspiring AI and backend developer. B.Tech CSE in Data Science, Centurion University, 2028.
 
 [Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
 
-![About](assets/heading-about.svg)
+## About
 
 I build backend systems, LLM applications and machine learning models with Python, TypeScript, PostgreSQL and Supabase. My recent work covers data cleaning pipelines, email classification and voice based billing. I like systems that are tested, measured and easy to explain.
 
 IBM Certified Data Analyst. CGPA 8.0.
 
-![Open to](assets/heading-open-to.svg)
+## Open to
 
 AI, backend and full-stack internships. Remote or Hyderabad. Available to start immediately.
 
-![Tech Stack](assets/heading-tech-stack.svg)
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express.js&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -24,7 +24,7 @@ AI, backend and full-stack internships. Remote or Hyderabad. Available to start 
 
 Also: RESTful APIs, Generative AI, LLM applications, NLP, XGBoost, MCP, Claude API, CI/CD, OOP, DBMS, Data Structures
 
-![Experience](assets/heading-experience.svg)
+## Experience
 
 **AI Engineer Intern, CadetX** (Sep 2026 to Dec 2026)
 Built a data cleaning and validation system with 4 modules. Team of 3. Stack: Python, Scikit-Learn, PyTorch, FastAPI and Docker. Dataset quality went from 85.20% to 99.57%. Consistency went from 58.46% to 98.96%. Tested on 1,015 records with 16 cleaning steps. Built an anomaly detection ensemble with 3 models: Isolation Forest, LOF and PyTorch Autoencoder. 1.00 ROC-AUC on controlled tests. Validation health score 92.64 out of 100. 13 pytest tests running in GitHub Actions CI.
@@ -33,7 +33,7 @@ Built a data cleaning and validation system with 4 modules. Team of 3. Stack: Py
 **Python Full Stack Intern, Infosys Springboard** (Dec 2026 to Feb 2027)
 Training in Python full-stack development and AI/ML through the Infosys Springboard programme.
 
-![Selected Projects](assets/heading-selected-projects.svg)
+## Selected Projects
 
 **BillFlow: voice-first billing for small shops**
 Role: backend and systems. Stack: React, TypeScript, Supabase, Ollama. Speak a sale, get a correct bill and ledger entry. 6-language parser at about 11 ms. Local LLM fallback with checks. Integer-paise append-only ledger. Supabase row-level security. 42+ test suites. 0 wrong-money errors in tests.
@@ -54,7 +54,7 @@ Crop disease detection and farmer query support. MobileNetV3 model: 98.4% accura
 Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Lifelines and SHAP.
 [Repository](https://github.com/lokix20/Customer-churn)
 
-![Certifications](assets/heading-certifications.svg)
+## Certifications
 
 - IBM AI Engineering Professional Certificate, IBM, 2026
 - IBM Deep Learning with PyTorch, Keras and TensorFlow, IBM, 2026
@@ -63,19 +63,19 @@ Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Life
 - IBM Data Analyst Professional Certificate, IBM, 2026
 - Model Context Protocol: Advanced Topics, Anthropic, 2026
 
-![Awards](assets/heading-awards.svg)
+## Awards
 
 - Top 500 Finalist, Scaler x Wispr Flow Hackathon, among 1 lakh participants
 - Special Jury Award, Talent AP Hackathon, top 15 of 700 applications
 - 1st Place, AI-Powered Hackathon (college) and Quantum Hackathon (Fall Fest)
 
-![Education](assets/heading-education.svg)
+## Education
 
 Centurion University, Andhra Pradesh. B.Tech, CSE in Data Science, 2024 to 2028. CGPA 8.0.
 Sri Chaitanya Junior College. Intermediate, TS Board, 93.7%, 2022 to 2024.
 Sri Chaitanya High School. Secondary School, TS Board, 87%, 2022.
 
-![Contact](assets/heading-contact.svg)
+## Contact
 
 Email: loknathmundru@gmail.com
 LinkedIn: https://www.linkedin.com/in/mundru-loknath-a497a7321
