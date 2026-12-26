@@ -1,6 +1,6 @@
-# Loknath Mundru
+![Loknath Mundru, Aspiring AI and backend developer](assets/banner.svg)
 
-Aspiring AI and backend developer. B.Tech CSE in Data Science, Centurion University, 2028.
+B.Tech CSE in Data Science, Centurion University, 2028.
 
 [Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
 
