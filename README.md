@@ -1,19 +1,21 @@
 # Loknath Mundru
 
-Aspiring AI and backend developer.
-B.Tech CSE in Data Science, Centurion University, 2028.
+I am a B.Tech student at Centurion University, CSE in Data Science, 2028 batch.
+I mostly work with Python and TypeScript. Backend and AI side.
 
 [Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
 
 ## About
 
-I build backend systems, LLM applications and machine learning models with Python, TypeScript, PostgreSQL and Supabase. My recent work covers data cleaning pipelines, email classification and voice based billing. Tested, measured, easy to explain.
+Most of my work is backend code and small AI features. Python, TypeScript, PostgreSQL, Supabase. That is my usual stack.
 
-IBM Certified Data Analyst. CGPA 8.0.
+Recent work was on data cleaning, email classification, and billing from voice input. I try to test things properly and check the numbers instead of just saying it works.
+
+IBM Certified Data Analyst. CGPA is 8.0.
 
 ## Open to
 
-AI, backend and full-stack internships. Remote or Hyderabad. Available to start immediately.
+Looking for an internship in AI, backend, or full-stack. Remote works. Hyderabad also works. I can start right away.
 
 ## Tech Stack
 
@@ -26,36 +28,48 @@ Also used in projects:
 Learning:
 ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
-Also: RESTful APIs, Generative AI, LLM applications, NLP, XGBoost, MCP, Claude API, CI/CD, OOP, DBMS, Data Structures
+I have also worked with REST APIs, LLM apps, NLP, XGBoost, MCP, Claude API and CI/CD. Basics like OOP, DBMS and data structures too.
 
 ## Experience
 
 **AI Engineer Intern, CadetX** (Sep 2026 to Dec 2026)
-Built a data cleaning and validation system with 4 modules. Team of 3. Stack: Python, Scikit-Learn, PyTorch, FastAPI and Docker. Dataset quality went from 85.20% to 99.57%. Consistency went from 58.46% to 98.96%. Tested on 1,015 records with 16 cleaning steps. Built an anomaly detection ensemble with 3 models: Isolation Forest, LOF and PyTorch Autoencoder. Anomaly labels in tests were injected faults, so scores there are a sanity check, not a production claim. Validation health score 92.64 out of 100. 13 pytest tests running in GitHub Actions CI.
+We built this in a team of 3. It cleans messy datasets and checks them, 4 modules in total. Python, scikit-learn, PyTorch, FastAPI, Docker.
+
+On 1,015 records with 16 cleaning steps, data quality went from 85.20% to 99.57%. Consistency from 58.46% to 98.96%. Health score came to 92.64 out of 100.
+
+For anomaly detection I used 3 models together. Isolation Forest, LOF, and a PyTorch autoencoder. In tests the anomaly labels were faults we injected ourselves, so those scores are only a sanity check. Not a production claim. 13 pytest tests run in GitHub Actions.
 [Repository](https://github.com/lokix20/Automated-Data-Cleaning-Validation-System)
 
 **Python Full Stack Training, Infosys Springboard** (Dec 2026 to Feb 2027)
-Training in Python full-stack development and AI/ML through the Infosys Springboard programme.
+This is a training programme. Python full-stack and some AI/ML topics.
 
 ## Selected Projects
 
-**BillFlow: voice-first billing for small shops**
-Role: backend and systems. Stack: React, TypeScript, Supabase, Ollama. Speak a sale, get a correct bill and ledger entry. 6-language parser at about 11 ms. Local LLM fallback with checks. Integer-paise append-only ledger. Supabase row-level security. Money paths covered by tests, no wrong-money errors found so far.
+**BillFlow: billing for small shops, using voice**
+I worked on the backend and systems side. React, TypeScript, Supabase, Ollama.
+
+Shopkeeper speaks a sale. App makes the bill and adds it to the ledger. The parser handles 6 languages and takes about 11 ms. If the parser is not sure, a local LLM helps, with checks after. Money is stored in paise as integers and the ledger is append-only, so old entries do not get changed. Row-level security is on in Supabase. Money paths have tests. No wrong-money errors found so far.
 [Repository](https://github.com/lokix20/BIllFlow)
 
-**Mailoma: AI email intelligence platform**
-Role: backend. Team of 4. Stack: Next.js, TypeScript, Supabase, PostgreSQL, Gemini. Classifies, summarises and prioritises Gmail and Outlook emails using LLMs across 14 domains. Modules: Smart Inbox, Action Centre and Deadlines. 96 of 104 audited emails classified correctly, 92.3% accuracy. Work is ongoing. Repo is private while the team builds it. Happy to walk through the code in an interview.
+**Mailoma: AI help for email**
+Team of 4, I do backend. Next.js, TypeScript, Supabase, PostgreSQL, Gemini.
 
-**Life Insurance Needs Finder and Advisory Platform**
-Stack: Next.js, TypeScript, FastAPI, Supabase. Life cover calculation using Net Needs checked against Human Life Value. Exact premium pricing from rate tables. ML policy ranker with 41% top-1 result on held-out data. API responses in 10 to 35 ms in local tests.
+It reads Gmail and Outlook mail and sorts it. Summary, priority, deadlines, that kind of thing. Works across 14 domains. Main parts are Smart Inbox, Action Centre and Deadlines.
+
+We checked 104 emails by hand. 96 were classified right, so 92.3%. Still building this. Repo is private for now, but I can walk through the code in an interview.
+
+**Life Insurance Needs Finder**
+Next.js, TypeScript, FastAPI, Supabase.
+
+It calculates how much life cover a person needs. Net Needs method, checked against Human Life Value. Premiums come from rate tables, not estimates. There is also an ML ranker for policies. It got 41% top-1 on held-out data, which is not great yet. API replies in 10 to 35 ms in local tests.
 [Repository](https://github.com/lokix20/Insurance)
 
-**Haritha Sahayak: AI farmer advisory system**
-Crop disease detection and farmer query support. MobileNetV3 model: 98.4% accuracy, 54,305 images across 38 classes.
+**Haritha Sahayak: help for farmers**
+Crop disease detection, plus answers for farmer questions. MobileNetV3 model, 98.4% accuracy. Trained on 54,305 images, 38 classes.
 [Repository](https://github.com/lokix20/haritha-sahayak)
 
-**Customer churn prediction and CLV**
-Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Lifelines and SHAP.
+**Customer churn and CLV**
+Predicting which customers will leave, and what they are worth. 7,040+ records. XGBoost, Lifelines, SHAP.
 [Repository](https://github.com/lokix20/Customer-churn)
 
 ## Certifications
