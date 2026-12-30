@@ -1,5 +1,3 @@
-![Loknath](assets/banner-pixel-retro.svg)
-
 # Loknath Mundru
 
 Aspiring AI and backend developer.
