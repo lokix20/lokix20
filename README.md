@@ -17,34 +17,37 @@ AI, backend and full-stack internships. Remote or Hyderabad. Available to start 
 
 ## Tech Stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express.js&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+Core:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express.js&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+Also used in projects:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+Learning:
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
 Also: RESTful APIs, Generative AI, LLM applications, NLP, XGBoost, MCP, Claude API, CI/CD, OOP, DBMS, Data Structures
 
 ## Experience
 
 **AI Engineer Intern, CadetX** (Sep 2026 to Dec 2026)
-Built a data cleaning and validation system with 4 modules. Team of 3. Stack: Python, Scikit-Learn, PyTorch, FastAPI and Docker. Dataset quality went from 85.20% to 99.57%. Consistency went from 58.46% to 98.96%. Tested on 1,015 records with 16 cleaning steps. Built an anomaly detection ensemble with 3 models: Isolation Forest, LOF and PyTorch Autoencoder. 1.00 ROC-AUC on controlled tests. Validation health score 92.64 out of 100. 13 pytest tests running in GitHub Actions CI.
+Built a data cleaning and validation system with 4 modules. Team of 3. Stack: Python, Scikit-Learn, PyTorch, FastAPI and Docker. Dataset quality went from 85.20% to 99.57%. Consistency went from 58.46% to 98.96%. Tested on 1,015 records with 16 cleaning steps. Built an anomaly detection ensemble with 3 models: Isolation Forest, LOF and PyTorch Autoencoder. Anomaly labels in tests were injected faults, so scores there are a sanity check, not a production claim. Validation health score 92.64 out of 100. 13 pytest tests running in GitHub Actions CI.
 [Repository](https://github.com/lokix20/Automated-Data-Cleaning-Validation-System)
 
-**Python Full Stack Intern, Infosys Springboard** (Dec 2026 to Feb 2027)
+**Python Full Stack Training, Infosys Springboard** (Dec 2026 to Feb 2027)
 Training in Python full-stack development and AI/ML through the Infosys Springboard programme.
 
 ## Selected Projects
 
 **BillFlow: voice-first billing for small shops**
-Role: backend and systems. Stack: React, TypeScript, Supabase, Ollama. Speak a sale, get a correct bill and ledger entry. 6-language parser at about 11 ms. Local LLM fallback with checks. Integer-paise append-only ledger. Supabase row-level security. 42+ test suites. 0 wrong-money errors in tests.
+Role: backend and systems. Stack: React, TypeScript, Supabase, Ollama. Speak a sale, get a correct bill and ledger entry. 6-language parser at about 11 ms. Local LLM fallback with checks. Integer-paise append-only ledger. Supabase row-level security. Money paths covered by tests, no wrong-money errors found so far.
 [Repository](https://github.com/lokix20/BIllFlow)
 
 **Mailoma: AI email intelligence platform**
-Role: backend. Team of 4. Stack: Next.js, TypeScript, Supabase, PostgreSQL, Gemini. Classifies, summarises and prioritises Gmail and Outlook emails using LLMs across 14 domains. Modules: Smart Inbox, Action Centre and Deadlines. 96 of 104 audited emails classified correctly, 92.3% accuracy. Work is ongoing. Repo is private.
+Role: backend. Team of 4. Stack: Next.js, TypeScript, Supabase, PostgreSQL, Gemini. Classifies, summarises and prioritises Gmail and Outlook emails using LLMs across 14 domains. Modules: Smart Inbox, Action Centre and Deadlines. 96 of 104 audited emails classified correctly, 92.3% accuracy. Work is ongoing. Repo is private while the team builds it. Happy to walk through the code in an interview.
 
 **Life Insurance Needs Finder and Advisory Platform**
-Stack: Next.js, TypeScript, FastAPI, Supabase. Life cover calculation using Net Needs checked against Human Life Value. Exact premium pricing from rate tables. ML policy ranker with 41% top-1 result on held-out data. 656 tests. API responses in 10 to 35 ms.
+Stack: Next.js, TypeScript, FastAPI, Supabase. Life cover calculation using Net Needs checked against Human Life Value. Exact premium pricing from rate tables. ML policy ranker with 41% top-1 result on held-out data. API responses in 10 to 35 ms in local tests.
 [Repository](https://github.com/lokix20/Insurance)
 
 **Haritha Sahayak: AI farmer advisory system**
@@ -58,11 +61,8 @@ Churn and customer lifetime value modelling on 7,040+ records with XGBoost, Life
 ## Certifications
 
 - IBM AI Engineering Professional Certificate, IBM, 2026
-- IBM Deep Learning with PyTorch, Keras and TensorFlow, IBM, 2026
-- Mastering Claude AI: Prompting, APIs, RAG, and MCP, Edureka, 2026
 - Microsoft Power BI Data Analyst Professional Certificate, 2026
 - IBM Data Analyst Professional Certificate, IBM, 2026
-- Model Context Protocol: Advanced Topics, Anthropic, 2026
 
 ## Awards
 
