@@ -1,12 +1,13 @@
 # Loknath Mundru
 
-Aspiring AI and backend developer. B.Tech CSE in Data Science, Centurion University, 2028.
+Aspiring AI and backend developer.
+B.Tech CSE in Data Science, Centurion University, 2028.
 
 [Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
 
 ## About
 
-I build backend systems, LLM applications and machine learning models with Python, TypeScript, PostgreSQL and Supabase. My recent work covers data cleaning pipelines, email classification and voice based billing. I like systems that are tested, measured and easy to explain.
+I build backend systems, LLM applications and machine learning models with Python, TypeScript, PostgreSQL and Supabase. My recent work covers data cleaning pipelines, email classification and voice based billing. Tested, measured, easy to explain.
 
 IBM Certified Data Analyst. CGPA 8.0.
 
