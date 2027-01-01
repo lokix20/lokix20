@@ -2,18 +2,15 @@
 
 Backend and AI engineer. I build tested systems in Python and TypeScript.
 
-I am a B.Tech student at Centurion University, CSE in Data Science, 2028 batch.
-I mostly work with Python and TypeScript. Backend and AI side.
-
 [Portfolio](https://portfolio-seven-lovat-50.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mundru-loknath-a497a7321) · [Email](mailto:loknathmundru@gmail.com)
 
 ## About
 
-Most of my work is backend code and small AI features. Python, TypeScript, PostgreSQL, Supabase. That is my usual stack.
+I am a B.Tech student in Computer Science and Engineering, specialising in Data Science, at Centurion University, 2028 batch.
 
-Recent work was on data cleaning, email classification, and billing from voice input. The numbers on this page come from tests and manual checks. 13 pytest tests in CI on the data cleaning system, money-path tests in BillFlow, and a hand-checked audit of 104 emails in Mailoma.
+I work across backend development, full-stack applications, and AI/ML. My main languages are Python and TypeScript, and I have built projects in data cleaning, email automation, voice-based billing, and predictive modelling.
 
-IBM Certified Data Analyst. CGPA is 8.0.
+I like building practical software that solves real problems, and I focus on clean code, testing, and measurable results. I have worked in teams on hackathon and internship projects, and I am comfortable owning the backend and systems side of a product.
 
 ## Open to
 
