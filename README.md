@@ -1,5 +1,7 @@
 # Loknath Mundru
 
+Backend and AI engineer. I build tested systems in Python and TypeScript.
+
 I am a B.Tech student at Centurion University, CSE in Data Science, 2028 batch.
 I mostly work with Python and TypeScript. Backend and AI side.
 
@@ -9,7 +11,7 @@ I mostly work with Python and TypeScript. Backend and AI side.
 
 Most of my work is backend code and small AI features. Python, TypeScript, PostgreSQL, Supabase. That is my usual stack.
 
-Recent work was on data cleaning, email classification, and billing from voice input. I try to test things properly and check the numbers instead of just saying it works.
+Recent work was on data cleaning, email classification, and billing from voice input. The numbers on this page come from tests and manual checks. 13 pytest tests in CI on the data cleaning system, money-path tests in BillFlow, and a hand-checked audit of 104 emails in Mailoma.
 
 IBM Certified Data Analyst. CGPA is 8.0.
 
@@ -46,7 +48,7 @@ For anomaly detection I used 3 models together. Isolation Forest, LOF, and a PyT
 [Repository](https://github.com/lokix20/Automated-Data-Cleaning-Validation-System)
 
 **Python Full Stack Training, Infosys Springboard** (Dec 2026 to Feb 2027)
-This is a training programme. Python full-stack and some AI/ML topics.
+Python full-stack development and AI/ML topics. In progress.
 
 ## Selected Projects
 
@@ -74,7 +76,7 @@ Crop disease detection, plus answers for farmer questions. MobileNetV3 model, 98
 [Repository](https://github.com/lokix20/haritha-sahayak)
 
 **Customer churn and CLV**
-Predicting which customers will leave, and what they are worth. 7,040+ records. XGBoost, Lifelines, SHAP.
+Predicting which customers will leave, and what they are worth. 7,043 records. XGBoost, Lifelines, SHAP. On the held-out test set, ROC-AUC 0.8475 and recall 0.8155.
 [Repository](https://github.com/lokix20/Customer-churn)
 
 ## Certifications
@@ -85,15 +87,15 @@ Predicting which customers will leave, and what they are worth. 7,040+ records. 
 
 ## Awards
 
-- Top 500 Finalist, Scaler x Wispr Flow Hackathon, among 1 lakh participants
+- Top 500 Finalist, Scaler x Wispr Flow Hackathon, among 100,000+ participants
 - Special Jury Award, Talent AP Hackathon, top 15 of 700 applications
 - 1st Place, AI-Powered Hackathon (college) and Quantum Hackathon (Fall Fest)
 
 ## Education
 
 Centurion University, Andhra Pradesh. B.Tech, CSE in Data Science, 2024 to 2028. CGPA 8.0.
-Sri Chaitanya Junior College. Intermediate, TS Board, 93.7%, 2022 to 2024.
-Sri Chaitanya High School. Secondary School, TS Board, 87%, 2022.
+Sri Chaitanya Junior College. Intermediate, Telangana State Board, 93.7%, 2022 to 2024.
+Sri Chaitanya High School. Secondary School, Telangana State Board, 87%, 2022.
 
 ## Contact
 
